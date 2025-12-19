@@ -1,0 +1,20 @@
+# 1. Remove corrupted virtual environment
+>> Remove-Item -Recurse -Force .venv
+>> 
+>> # 2. Create new virtual environment
+>> python -m venv venv
+>> 
+>> # 3. Activate it
+>> .\venv\Scripts\Activate
+>>
+>> # 4. Install packages one by one
+>> pip install streamlit
+>> pip install pandas
+>> pip install numpy
+>> pip install scikit-learn
+>> pip install nltk
+>> pip install joblib
+>> pip install plotly
+>>
+>> # 5. Run your app
+>> streamlit run app_simple.py
